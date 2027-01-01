@@ -35,7 +35,7 @@ fritzreport = "fritzreport.__main__:main"
 # Anheben ist ein eigener Commit.
 lint = [
     "ruff==0.17.6", "mypy==2.4.1", "coverage==7.17.4",
-    "types-requests==2.33.0.20261030", "types-defusedxml==0.7.0.20260504",
+    "types-requests==2.33.0.20261030", "types-defusedxml==0.7.0.20261226",
 ]
 dev = ["pyinstaller>=6", "pytest>=7", "certifi", "fritzforensik[lint]"]
 
